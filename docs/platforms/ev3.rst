@@ -4,8 +4,9 @@ LEGO MINDSTORMS EV3
 
 EV3 is a programmable LEGO brick produced by `LEGO <http://lego.com/>`_.
 
-The EV3 has 64MB RAM and the processor is a TI Sitara AM1808 with 300 MHz.
-It has 16 MB Flash memory with a microSDHC Slot
+The EV3 has 64 MB of RAM and the processor is a TI Sitara AM1808 running at 300 MHz.
+It has 16 MB of flash memory and a microSDHC card slot for additional storage.
+
 
 Power
 =====
